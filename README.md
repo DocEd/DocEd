@@ -1,14 +1,10 @@
 ## About Me
 
-I'm a doctor and academic working in anaesthesia and intensive care medicine based in North London.
-My academic role is as an NIHR clinical lecturer at UCL where I am interested in the re-use of electronic health records for research.
-Particularly where research goals may be challenging to answer under traditional frameworks because anticipated effect sizes are very small, that its too expensive, or there are concerns over equipoise.
+I am a doctor working in anaesthesia and intensive care medicine based in the UK in London.
+My research background is in the reuse of routinely collected longitudinal healthcare data for research.
+My interests are directed towards research goals that may be challenging to meet under traditional frameworks because anticipated effect sizes are very small, that it is too expensive to run a classical trial, or there are concerns over equipoise.
+My PhD investigated the safe limits—including addressing intrinsic biases—of these resources.
+This ties with my clinical interest in sepsis, where my research took steps towards a better understanding of "time zero" and the association between physiological trajectories and outcomes in sepsis.
 
-I am currently working on 2 major projects:
-
-1. Physiological trajectories of sepsis in critical care. In particular:
-    - Accounting for informatively missing data as a methodological consideration using [joint models](https://mc-stan.org/rstanarm/articles/jm.html).
-    - The impact of [oxygen](https://www.atsjournals.org/doi/abs/10.1164/rccm.201904-0849OC) as a longitudinal treatment effect.
-2. [DECOVID](https://www.decovid.org): a research platform to use secondary use data to inform treatment options in COVID-19.
-
-I am a proponent of reproducible research and open data and am undertaking a fellowship with the Software Sustainability Institute to explore the use of synthetic patient data to facailite these goals in clinical research.
+As a past fellow of the Software Sustainability Institute, I am a strong proponent of open data, reproducible research and free1 and open software.
+When I am not tinkering with ventilators or R, I try to spend as much time as possible with my wonderful partner and children.
