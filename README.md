@@ -29,10 +29,7 @@ attempt at paying it forward.
 
 As a past fellow of the Software Sustainability Institute, I
 am a strong proponent of open data, reproducible research
-and free[^1] and open software. When I am not tinkering with
-ventilators or R, I can usually be found running, reading
-and watching science fiction, or going on adventures with my
-wonderful children.
+and free[^1] and open software.
 
 [^1]:Free as in freedom.
 
@@ -59,3 +56,4 @@ wonderful children.
 - Trials in Intensive Care Medicine
 - Statistical literacy in medicine
 - Running and calisthenics
+- Science fiction
