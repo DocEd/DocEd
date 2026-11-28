@@ -14,7 +14,8 @@ where my research took steps towards a better understanding
 of "time zero" and the association between physiological
 trajectories and outcomes in sepsis.
 
-I started this lab group as a way to bring together and
+My lab, (The Data Science Breakfast Club)[https://datascibc.github.io] was
+formed as a way to bring together and
 support like minded individuals, improve local patient care
 using data informed methods, and engage with research in a
 positive way.
